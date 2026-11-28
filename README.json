@@ -19,7 +19,7 @@
             "open_issues": 36,
             "owner": "Shopify",
             "repo": "dawn",
-            "stars": 3111,
+            "stars": 3110,
             "topics": []
           },
           "first_seen": "2026-08-28T23:39:38.037Z"
@@ -113,7 +113,7 @@
                 "open_issues": 46,
                 "owner": "Shopify",
                 "repo": "polaris-react-archive",
-                "stars": 6143,
+                "stars": 6141,
                 "topics": [
                   "component-library",
                   "design-system",
@@ -179,11 +179,11 @@
                 "id": 538665344,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:52:43Z",
-                "open_issues": 87,
+                "last_commit": "2026-11-28T04:01:17Z",
+                "open_issues": 84,
                 "owner": "Shopify",
                 "repo": "hydrogen",
-                "stars": 2186,
+                "stars": 2185,
                 "topics": [
                   "hydrogen",
                   "nextjs",
@@ -355,7 +355,7 @@
                 "id": 1182092885,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:52:34Z",
+                "last_commit": "2026-11-28T21:50:45Z",
                 "open_issues": 9,
                 "owner": "vinpatel",
                 "repo": "aeorank",
@@ -433,10 +433,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-08-17T01:08:04Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "barrel",
                 "repo": "shopify-vite",
-                "stars": 470,
+                "stars": 469,
                 "topics": [
                   "frontend-tooling",
                   "integration",
@@ -831,7 +831,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:40:19Z",
-                "open_issues": 163,
+                "open_issues": 166,
                 "owner": "Shopify",
                 "repo": "shopify-app-js",
                 "stars": 547,
@@ -851,7 +851,7 @@
                 "id": 518853694,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T16:00:10Z",
+                "last_commit": "2026-11-28T01:36:48Z",
                 "open_issues": 19,
                 "owner": "nestjs-shopify",
                 "repo": "nestjs-shopify",
@@ -1798,7 +1798,7 @@
                 "open_issues": 0,
                 "owner": "VienDinhCom",
                 "repo": "next-shopify-storefront",
-                "stars": 873,
+                "stars": 874,
                 "topics": [
                   "eslint",
                   "graphql",
@@ -1860,7 +1860,7 @@
                 "open_issues": 1,
                 "owner": "kinngh",
                 "repo": "shopify-nextjs-prisma-app",
-                "stars": 516,
+                "stars": 517,
                 "topics": [
                   "next",
                   "nextjs",
@@ -2338,7 +2338,7 @@
             "open_issues": 8,
             "owner": "freakdesign",
             "repo": "Shopify-code-snippets",
-            "stars": 601,
+            "stars": 602,
             "topics": []
           },
           "first_seen": "2026-08-28T23:39:38.037Z"
@@ -2590,7 +2590,7 @@
                 "open_issues": 28,
                 "owner": "Shopify",
                 "repo": "Shopify-AI-Toolkit",
-                "stars": 655,
+                "stars": 657,
                 "topics": [
                   "gemini-cli-extension"
                 ]
@@ -2725,7 +2725,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:54:28.062Z",
+    "last_updated": "2026-11-28T21:52:05.258Z",
     "original_repository_info": {
       "archived": false,
       "description": "📌✨A curated list of awesome Shopify resources, libraries and open source projects.",
